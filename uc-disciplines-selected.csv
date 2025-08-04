@@ -1,0 +1,35 @@
+group,category,title,code
+Arts & Humanities,"Foreign Languages, Literatures, And Linguistics",Linguistics,16.0102
+Interdisciplinary Studies,Library Science,Library and Information Science,25.0101
+Interdisciplinary Studies,Multi/Interdisciplinary Studies,"Multi-/Interdisciplinary Studies, General",30.0000
+Interdisciplinary Studies,Multi/Interdisciplinary Studies,Behavioral Sciences,30.1701
+Interdisciplinary Studies,Multi/Interdisciplinary Studies,Computational Science,30.3001
+Interdisciplinary Studies,Multi/Interdisciplinary Studies,Human Computer Interaction,30.3101
+Interdisciplinary Studies,Multi/Interdisciplinary Studies,Linguistics and Computer Science,30.4801
+Interdisciplinary Studies,Multi/Interdisciplinary Studies,"Data Science, General",30.7001
+Interdisciplinary Studies,Multi/Interdisciplinary Studies,"Data Science, Other",30.7099
+Interdisciplinary Studies,Multi/Interdisciplinary Studies,"Data Analytics, General",30.7101
+Interdisciplinary Studies,Multi/Interdisciplinary Studies,"Data Analytics, Other",30.7199
+Professional Studies,"Business, Management, Marketing, And Related Support Services",Information Resources Management,52.1206
+Professional Studies,"Business, Management, Marketing, And Related Support Services",Knowledge Management,52.1207
+Professional Studies,"Business, Management, Marketing, And Related Support Services",Digital Marketing,52.1404
+STEM,Computer And Information Sciences And Support Services,"Computer and Information Sciences, General",11.0101
+STEM,Computer And Information Sciences And Support Services,Information Technology,11.0103
+STEM,Computer And Information Sciences And Support Services,Informatics,11.0104
+STEM,Computer And Information Sciences And Support Services,Human-Centered Technology Design,11.0105
+STEM,Computer And Information Sciences And Support Services,"Computer and Information Sciences,  Other",11.0199
+STEM,Computer And Information Sciences And Support Services,Computer Science,11.0701
+STEM,Computer And Information Sciences And Support Services,"Modeling, Virtual Environments and Simulation",11.0804
+STEM,Engineering/Engineering-Related Technologies/Technicians,Applied Engineering Technologies/Technicians,15.0001
+STEM,Mathematics And Statistics,"Statistics, General",27.0501
+STEM,Mathematics And Statistics,"Statistics, Other",27.0599
+Social Sciences,"Communication, Journalism, And Related Programs","Communication, General",09.0100
+Social Sciences,"Communication, Journalism, And Related Programs",Political Communication,09.0904
+Social Sciences,Psychology,Applied Psychology,42.2813
+Social Sciences,Psychology,"Psychology, Other",42.9999
+Social Sciences,Social Sciences,"Social Sciences, General",45.0101
+Social Sciences,Social Sciences,Research Methodology and Quantitative Methods,45.0102
+Social Sciences,Social Sciences,Survey Research/Methodology,45.0103
+Social Sciences,Social Sciences,"Social Sciences, Other",45.0199
+Social Sciences,Social Sciences,"Sociology, General",45.1101
+Social Sciences,Social Sciences,"Social Sciences, Other",45.9999

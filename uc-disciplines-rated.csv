@@ -1,0 +1,35 @@
+﻿group,category,title,code,rating
+Interdisciplinary Studies,Multi/Interdisciplinary Studies,Computational Science,30.3001,1
+Interdisciplinary Studies,Multi/Interdisciplinary Studies,Human Computer Interaction,30.3101,1
+Interdisciplinary Studies,Multi/Interdisciplinary Studies,"Data Science, General",30.7001,1
+Social Sciences,Social Sciences,"Social Sciences, General",45.0101,1
+Interdisciplinary Studies,Library Science,Library and Information Science,25.0101,2
+Interdisciplinary Studies,Multi/Interdisciplinary Studies,Behavioral Sciences,30.1701,2
+Interdisciplinary Studies,Multi/Interdisciplinary Studies,Linguistics and Computer Science,30.4801,2
+Interdisciplinary Studies,Multi/Interdisciplinary Studies,"Data Science, General",30.7001,2
+STEM,Computer And Information Sciences And Support Services,Informatics,11.0104,2
+STEM,Computer And Information Sciences And Support Services,"Computer and Information Sciences,  Other",11.0199,2
+STEM,Computer And Information Sciences And Support Services,Computer Science,11.0701,2
+Social Sciences,"Communication, Journalism, And Related Programs",Political Communication,09.0904,2
+Social Sciences,Social Sciences,Research Methodology and Quantitative Methods,45.0102,2
+Social Sciences,Social Sciences,"Social Sciences, Other",45.0199,2
+Arts & Humanities,"Foreign Languages, Literatures, And Linguistics",Linguistics,16.0102,3
+Interdisciplinary Studies,Multi/Interdisciplinary Studies,"Data Science, Other",30.7099,3
+Interdisciplinary Studies,Multi/Interdisciplinary Studies,"Data Analytics, Other",30.7199,3
+Professional Studies,"Business, Management, Marketing, And Related S...",Digital Marketing,52.1404,3
+STEM,Computer And Information Sciences And Support Services,"Computer and Information Sciences, General",11.0101,3
+STEM,Computer And Information Sciences And Support Services,Information Technology,11.0103,3
+STEM,Computer And Information Sciences And Support Services,Human-Centered Technology Design,11.0105,3
+Social Sciences,"Communication, Journalism, And Related Programs","Communication, General",09.0100,3
+Social Sciences,Psychology,Applied Psychology,42.2813,3
+Social Sciences,Psychology,"Psychology, Other",42.9999,3
+Social Sciences,Social Sciences,Survey Research/Methodology,45.0103,3
+Social Sciences,Social Sciences,"Sociology, General",45.1101,3
+Interdisciplinary Studies,Multi/Interdisciplinary Studies,"Multi-/Interdisciplinary Studies, General",30.0000,4
+Professional Studies,"Business, Management, Marketing, And Related S...",Information Resources Management,52.1206,4
+Professional Studies,"Business, Management, Marketing, And Related S...",Knowledge Management,52.1207,4
+STEM,Computer And Information Sciences And Support Services,"Modeling, Virtual Environments and Simulation",11.0804,4
+STEM,Mathematics And Statistics,"Statistics, General",27.0501,4
+STEM,Mathematics And Statistics,"Statistics, Other",27.0599,4
+Social Sciences,Social Sciences,"Social Sciences, Other",45.9999,4
+STEM,Engineering/Engineering-Related Technologies/Technicians,Applied Engineering Technologies/Technicians,15.0001,5
